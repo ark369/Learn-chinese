@@ -1,0 +1,1477 @@
+{
+  "appTitle": "Zodiac Lanterns",
+  "appTitleZh": "生肖廣東話",
+  "tones": [
+    {
+      "tone": 1,
+      "name": "High Level",
+      "zhName": "高平調",
+      "chao": "55",
+      "color": "#D94436",
+      "bg": "#FCECEB",
+      "kidCue": "High & steady — flying kite!",
+      "classicChar": "詩",
+      "classicJyutping": "si1",
+      "classicMeaning": "poem",
+      "kidWord": "媽",
+      "kidJyutping": "maa1",
+      "kidMeaning": "Mom",
+      "kidEmoji": "👩",
+      "audioId": "tone_1_kid",
+      "classicAudioId": "tone_1_classic",
+      "path": "M 14 18 L 86 18"
+    },
+    {
+      "tone": 2,
+      "name": "High Rising",
+      "zhName": "高升調",
+      "chao": "35",
+      "color": "#E07A2B",
+      "bg": "#FDF1E6",
+      "kidCue": "Zooms way up — like asking 'huh?!'",
+      "classicChar": "史",
+      "classicJyutping": "si2",
+      "classicMeaning": "history",
+      "kidWord": "水",
+      "kidJyutping": "seoi2",
+      "kidMeaning": "Water",
+      "kidEmoji": "💧",
+      "audioId": "tone_2_kid",
+      "classicAudioId": "tone_2_classic",
+      "path": "M 14 48 Q 52 44 86 16"
+    },
+    {
+      "tone": 3,
+      "name": "Mid Level",
+      "zhName": "中平調",
+      "chao": "33",
+      "color": "#2E8B6E",
+      "bg": "#E9F5F0",
+      "kidCue": "Calm middle — gliding cloud!",
+      "classicChar": "試",
+      "classicJyutping": "si3",
+      "classicMeaning": "try",
+      "kidWord": "菜",
+      "kidJyutping": "coi3",
+      "kidMeaning": "Veggies",
+      "kidEmoji": "🥬",
+      "audioId": "tone_3_kid",
+      "classicAudioId": "tone_3_classic",
+      "path": "M 14 44 L 86 44"
+    },
+    {
+      "tone": 4,
+      "name": "Low Falling",
+      "zhName": "低降調",
+      "chao": "21",
+      "color": "#3A6EA5",
+      "bg": "#EAF1F8",
+      "kidCue": "Swoops down low — sleepy slide!",
+      "classicChar": "時",
+      "classicJyutping": "si4",
+      "classicMeaning": "time",
+      "kidWord": "鞋",
+      "kidJyutping": "haai4",
+      "kidMeaning": "Shoe",
+      "kidEmoji": "👟",
+      "audioId": "tone_4_kid",
+      "classicAudioId": "tone_4_classic",
+      "path": "M 14 58 Q 50 66 86 78"
+    },
+    {
+      "tone": 5,
+      "name": "Low Rising",
+      "zhName": "低升調",
+      "chao": "23",
+      "color": "#8E5EA2",
+      "bg": "#F3EDF7",
+      "kidCue": "Gentle little hill — small climb!",
+      "classicChar": "市",
+      "classicJyutping": "si5",
+      "classicMeaning": "market",
+      "kidWord": "馬",
+      "kidJyutping": "maa5",
+      "kidMeaning": "Horse",
+      "kidEmoji": "🐴",
+      "audioId": "tone_5_kid",
+      "classicAudioId": "tone_5_classic",
+      "path": "M 14 64 Q 52 60 86 44"
+    },
+    {
+      "tone": 6,
+      "name": "Low Level",
+      "zhName": "低平調",
+      "chao": "22",
+      "color": "#5B6B73",
+      "bg": "#EEF1F3",
+      "kidCue": "Low & steady — quiet river!",
+      "classicChar": "事",
+      "classicJyutping": "si6",
+      "classicMeaning": "matter",
+      "kidWord": "飯",
+      "kidJyutping": "faan6",
+      "kidMeaning": "Rice",
+      "kidEmoji": "🍚",
+      "audioId": "tone_6_kid",
+      "classicAudioId": "tone_6_classic",
+      "path": "M 14 66 L 86 66"
+    }
+  ],
+  "cheers": [
+    { "id": "cheer_1", "zh": "好叻呀！", "jyutping": "hou2 lek1 aa3!", "en": "So smart!" },
+    { "id": "cheer_2", "zh": "答啱咗呀！", "jyutping": "daap3 ngaam1 zo2 aa3!", "en": "You got it right!" },
+    { "id": "cheer_3", "zh": "好勁呀！", "jyutping": "hou2 ging6 aa3!", "en": "Awesome!" },
+    { "id": "cheer_4", "zh": "加油呀！", "jyutping": "gaa1 jau2 aa3!", "en": "Keep going!" }
+  ],
+  "zodiacAnimals": [
+    { "id": "rat", "order": 1, "zh": "鼠", "colloquial": "老鼠", "jyutping": "syu2", "colloquialJyutping": "lou5 syu2", "en": "Rat", "classifier": "隻", "classifierJyutping": "zek3", "emoji": "🐭", "image": "/images/guardian_rat.jpg", "playable": true },
+    { "id": "ox", "order": 2, "zh": "牛", "colloquial": "牛牛", "jyutping": "ngau4", "colloquialJyutping": "ngau4 ngau2", "en": "Ox", "classifier": "隻", "classifierJyutping": "zek3", "emoji": "🐮", "image": "/images/guardian_ox.jpg", "playable": true },
+    { "id": "tiger", "order": 3, "zh": "虎", "colloquial": "老虎", "jyutping": "fu2", "colloquialJyutping": "lou5 fu2", "en": "Tiger", "classifier": "隻", "classifierJyutping": "zek3", "emoji": "🐯", "image": "/images/guardian_tiger.jpg", "playable": true },
+    { "id": "rabbit", "order": 4, "zh": "兔", "colloquial": "兔仔", "jyutping": "tou3", "colloquialJyutping": "tou3 zai2", "en": "Rabbit", "classifier": "隻", "classifierJyutping": "zek3", "emoji": "🐰", "image": "/images/guardian_rabbit.jpg", "playable": true },
+    { "id": "dragon", "order": 5, "zh": "龍", "colloquial": "龍龍", "jyutping": "lung4", "colloquialJyutping": "lung4 lung2", "en": "Dragon", "classifier": "條", "classifierJyutping": "tiu4", "emoji": "🐲", "image": "/images/guardian_dragon.jpg", "playable": true },
+    { "id": "snake", "order": 6, "zh": "蛇", "colloquial": "蛇仔", "jyutping": "se4", "colloquialJyutping": "se4 zai2", "en": "Snake", "classifier": "條", "classifierJyutping": "tiu4", "emoji": "🐍", "image": "/images/guardian_snake.jpg", "playable": true },
+    { "id": "horse", "order": 7, "zh": "馬", "colloquial": "馬仔", "jyutping": "maa5", "colloquialJyutping": "maa5 zai2", "en": "Horse", "classifier": "隻", "classifierJyutping": "zek3", "emoji": "🐴", "playable": false, "upcomingTheme": "Transportation & Adventures" },
+    { "id": "goat", "order": 8, "zh": "羊", "colloquial": "羊咩咩", "jyutping": "joeng4", "colloquialJyutping": "joeng4 me1 me1", "en": "Goat", "classifier": "隻", "classifierJyutping": "zek3", "emoji": "🐐", "playable": false, "upcomingTheme": "Weather & Seasons" },
+    { "id": "monkey", "order": 9, "zh": "猴", "colloquial": "馬騮", "jyutping": "hau4", "colloquialJyutping": "maa5 lau1", "en": "Monkey", "classifier": "隻", "classifierJyutping": "zek3", "emoji": "🐒", "playable": false, "upcomingTheme": "Playground & Sports" },
+    { "id": "rooster", "order": 10, "zh": "雞", "colloquial": "雞仔", "jyutping": "gai1", "colloquialJyutping": "gai1 zai2", "en": "Rooster", "classifier": "隻", "classifierJyutping": "zek3", "emoji": "🐓", "playable": false, "upcomingTheme": "Clock & Daily Routine" },
+    { "id": "dog", "order": 11, "zh": "狗", "colloquial": "狗仔", "jyutping": "gau2", "colloquialJyutping": "gau2 zai2", "en": "Dog", "classifier": "隻", "classifierJyutping": "zek3", "emoji": "🐕", "playable": false, "upcomingTheme": "School & Friends" },
+    { "id": "pig", "order": 12, "zh": "豬", "colloquial": "豬仔", "jyutping": "zyu1", "colloquialJyutping": "zyu1 zai2", "en": "Pig", "classifier": "隻", "classifierJyutping": "zek3", "emoji": "🐖", "playable": false, "upcomingTheme": "Festivals & Lunar New Year" }
+  ],
+  "spyLetters": [
+    {
+      "letter": "j",
+      "soundsLike": "English 'y' (as in 'yes')",
+      "trap": "NOT 'j' like jump!",
+      "exampleZh": "一",
+      "exampleJyutping": "jat1",
+      "exampleEn": "one (sounds like 'yat')",
+      "audioId": "word_rabbit_1"
+    },
+    {
+      "letter": "c",
+      "soundsLike": "Sharp 'ts' (as in 'cats')",
+      "trap": "NOT 'k' like cat!",
+      "exampleZh": "叉燒包",
+      "exampleJyutping": "caa1 siu1 baau1",
+      "exampleEn": "BBQ pork bun ('tsa-siu-bao')",
+      "audioId": "word_ox_6"
+    },
+    {
+      "letter": "z",
+      "soundsLike": "Crisp 'dz / ts' (like 'cards')",
+      "trap": "NOT buzzing 'z' like zoo!",
+      "exampleZh": "早晨",
+      "exampleJyutping": "zou2 san4",
+      "exampleEn": "Good morning! ('dzou-san')",
+      "audioId": "word_rat_1"
+    },
+    {
+      "letter": "yu",
+      "soundsLike": "Say 'ee' with rounded 'oo' lips!",
+      "trap": "A special Cantonese vowel!",
+      "exampleZh": "魚",
+      "exampleJyutping": "jyu2",
+      "exampleEn": "fish",
+      "audioId": "word_tiger_3"
+    }
+  ],
+  "minimalPairs": [
+    {
+      "id": "mp_1",
+      "contrastLabel": "Tone 1 (High) vs. Tone 2 (Rising)",
+      "a": { "zh": "湯", "jyutping": "tong1", "en": "Soup", "emoji": "🥣", "carrier": "呢碗係湯。", "tone": 1 },
+      "b": { "zh": "糖", "jyutping": "tong2", "en": "Candy", "emoji": "🍬", "carrier": "呢粒係糖。", "tone": 2 }
+    },
+    {
+      "id": "mp_2",
+      "contrastLabel": "Tone 1 (High) vs. Tone 5 (Low Rising)",
+      "a": { "zh": "媽", "jyutping": "maa1", "en": "Mom", "emoji": "👩", "carrier": "我嗌阿媽。", "tone": 1 },
+      "b": { "zh": "馬", "jyutping": "maa5", "en": "Horse", "emoji": "🐴", "carrier": "我睇匹馬。", "tone": 5 }
+    },
+    {
+      "id": "mp_3",
+      "contrastLabel": "Tone 1 (High) vs. Tone 6 (Low Level)",
+      "a": { "zh": "書", "jyutping": "syu1", "en": "Book", "emoji": "📖", "carrier": "呢本係書。", "tone": 1 },
+      "b": { "zh": "樹", "jyutping": "syu6", "en": "Tree", "emoji": "🌳", "carrier": "嗰棵係樹。", "tone": 6 }
+    },
+    {
+      "id": "mp_4",
+      "contrastLabel": "Tone 5 (Low Rising) vs. Tone 6 (Low Level)",
+      "a": { "zh": "買", "jyutping": "maai5", "en": "Buy", "emoji": "🛍️", "carrier": "我想買嘢。", "tone": 5 },
+      "b": { "zh": "賣", "jyutping": "maai6", "en": "Sell", "emoji": "🏪", "carrier": "佢喺度賣嘢。", "tone": 6 }
+    },
+    {
+      "id": "mp_5",
+      "contrastLabel": "Checked Tone 1 (-k) vs. Checked Tone 6 (-k)",
+      "a": { "zh": "色", "jyutping": "sik1", "en": "Color", "emoji": "🎨", "carrier": "呢隻係紅色。", "tone": 1 },
+      "b": { "zh": "食", "jyutping": "sik6", "en": "Eat", "emoji": "🍽️", "carrier": "我鍾意食嘢。", "tone": 6 }
+    },
+    {
+      "id": "mp_6",
+      "contrastLabel": "Tone 2 (High Rising) vs. Tone 6 (Low Level)",
+      "a": { "zh": "畀", "jyutping": "bei2", "en": "Give", "emoji": "🎁", "carrier": "畀個波我！", "tone": 2 },
+      "b": { "zh": "鼻", "jyutping": "bei6", "en": "Nose", "emoji": "👃", "carrier": "摸下個鼻！", "tone": 6 }
+    }
+  ],
+  "coopOrders": [
+    {
+      "id": "coop_1",
+      "customerEmoji": "🐭",
+      "customerName": "Clever Rat",
+      "zh": "唔該，我要一籠蝦餃！",
+      "jyutping": "m4 goi1, ngo5 jiu3 jat1 lung4 haa1 gaau2!",
+      "en": "Please, I want a basket of shrimp dumplings!",
+      "targetItems": ["word_ox_4"]
+    },
+    {
+      "id": "coop_2",
+      "customerEmoji": "🐯",
+      "customerName": "Baby Tiger",
+      "zh": "我想食燒賣同叉燒包呀！",
+      "jyutping": "ngo5 soeng2 sik6 siu1 maai2 tung4 caa1 siu1 baau1 aa3!",
+      "en": "I want to eat siu mai and BBQ pork bun!",
+      "targetItems": ["word_ox_5", "word_ox_6"]
+    },
+    {
+      "id": "coop_3",
+      "customerEmoji": "🐰",
+      "customerName": "Jade Rabbit",
+      "zh": "我要飲茶，仲要一個橙！",
+      "jyutping": "ngo5 jiu3 jam2 caa4, zung6 jiu3 jat1 go3 caang2!",
+      "en": "I want tea, and also an orange!",
+      "targetItems": ["word_ox_1", "word_ox_7"]
+    },
+    {
+      "id": "coop_4",
+      "customerEmoji": "🐲",
+      "customerName": "Sky Dragon",
+      "zh": "好肚餓呀！我想食飯同雪糕！",
+      "jyutping": "hou2 tou5 ngo6 aa3! ngo5 soeng2 sik6 faan6 tung4 syut3 gou1!",
+      "en": "So hungry! I want rice and ice cream!",
+      "targetItems": ["word_ox_2", "word_ox_8"]
+    },
+    {
+      "id": "coop_5",
+      "customerEmoji": "🐍",
+      "customerName": "Cozy Snake",
+      "zh": "唔該畀杯水我，再要蝦餃啦！",
+      "jyutping": "m4 goi1 bei2 bui1 seoi2 ngo5, zoi3 jiu3 haa1 gaau2 laa1!",
+      "en": "Please give me water, and shrimp dumplings too!",
+      "targetItems": ["word_ox_3", "word_ox_4"]
+    }
+  ],
+  "realms": [
+    {
+      "id": "rat",
+      "week": 1,
+      "zodiacZh": "鼠",
+      "zodiacName": "Clever Rat",
+      "titleEn": "Morning Tea & Family",
+      "titleZh": "屋企人同打招呼",
+      "subtitle": "Greetings, polite Cantonese, and family members",
+      "accent": "#D94436",
+      "image": "/images/guardian_rat.jpg",
+      "emoji": "🐭",
+      "greetingZh": "早晨呀！歡迎嚟到鼠鼠茶居！",
+      "greetingJyutping": "zou2 san4 aa3! fun1 jing4 lai4 dou3 syu2 syu2 caa4 geoi1!",
+      "greetingEn": "Good morning! Welcome to Rat's Tea House!",
+      "dinnerMission": {
+        "zh": "爸爸媽媽，唔該晒呀！",
+        "jyutping": "baa4 baa1 maa4 maa1, m4 goi1 saai3 aa3!",
+        "en": "Say 'm4 goi1 saai3 aa3!' (Thank you so much!) when someone passes you food tonight, or 'zou2 san4 aa3!' tomorrow morning!"
+      },
+      "words": [
+        {
+          "id": "word_rat_1",
+          "zh": "早晨",
+          "jyutping": "zou2 san4",
+          "syllables": [
+            { "char": "早", "jp": "zou2", "tone": 2 },
+            { "char": "晨", "jp": "san4", "tone": 4 }
+          ],
+          "en": "Good morning!",
+          "emoji": "🌅",
+          "carrierZh": "爸爸，早晨呀！",
+          "carrierJyutping": "baa4 baa1, zou2 san4 aa3!",
+          "carrierEn": "Good morning, Dad!",
+          "radical": "日",
+          "radicalMeaning": "sun",
+          "funFact": "Look at the top of 早 — it's 日 (sun)! Cantonese families greet every morning with 早晨!",
+          "isChecked": false
+        },
+        {
+          "id": "word_rat_2",
+          "zh": "唔該",
+          "jyutping": "m4 goi1",
+          "syllables": [
+            { "char": "唔", "jp": "m4", "tone": 4 },
+            { "char": "該", "jp": "goi1", "tone": 1 }
+          ],
+          "en": "Thank you (favor) / Excuse me",
+          "emoji": "🙏",
+          "carrierZh": "唔該晒你呀！",
+          "carrierJyutping": "m4 goi1 saai3 nei5 aa3!",
+          "carrierEn": "Thank you so much for helping!",
+          "radical": "口",
+          "radicalMeaning": "mouth",
+          "funFact": "In Cantonese, use 唔該 whenever someone helps you or passes you food!",
+          "isChecked": false
+        },
+        {
+          "id": "word_rat_3",
+          "zh": "多謝",
+          "jyutping": "do1 ze6",
+          "syllables": [
+            { "char": "多", "jp": "do1", "tone": 1 },
+            { "char": "謝", "jp": "ze6", "tone": 6 }
+          ],
+          "en": "Thank you (gift)",
+          "emoji": "🎁",
+          "carrierZh": "多謝媽媽嘅禮物！",
+          "carrierJyutping": "do1 ze6 maa4 maa1 ge3 lai5 mat6!",
+          "carrierEn": "Thank you for Mom's gift!",
+          "radical": "言",
+          "radicalMeaning": "words",
+          "funFact": "Use 多謝 for gifts, compliments, and Lunar New Year red pockets (利是)!",
+          "isChecked": false
+        },
+        {
+          "id": "word_rat_4",
+          "zh": "爸爸",
+          "jyutping": "baa4 baa1",
+          "syllables": [
+            { "char": "爸", "jp": "baa4", "tone": 4 },
+            { "char": "爸", "jp": "baa1", "tone": 1 }
+          ],
+          "en": "Dad",
+          "emoji": "👨",
+          "carrierZh": "呢個係我爸爸。",
+          "carrierJyutping": "ni1 go3 hai6 ngo5 baa4 baa1.",
+          "carrierEn": "This is my dad.",
+          "radical": "父",
+          "radicalMeaning": "father",
+          "funFact": "Notice the playful Hong Kong melody: low-falling baa4 then high baa1!",
+          "isChecked": false
+        },
+        {
+          "id": "word_rat_5",
+          "zh": "媽媽",
+          "jyutping": "maa4 maa1",
+          "syllables": [
+            { "char": "媽", "jp": "maa4", "tone": 4 },
+            { "char": "媽", "jp": "maa1", "tone": 1 }
+          ],
+          "en": "Mom",
+          "emoji": "👩",
+          "carrierZh": "我好錫媽媽呀！",
+          "carrierJyutping": "ngo5 hou2 sek3 maa4 maa1 aa3!",
+          "carrierEn": "I love Mom so much!",
+          "radical": "女",
+          "radicalMeaning": "woman",
+          "funFact": "Classic character secret: 女 (woman) gives meaning, 馬 (horse, maa5) gives the 'ma' sound!",
+          "isChecked": false
+        },
+        {
+          "id": "word_rat_6",
+          "zh": "哥哥",
+          "jyutping": "go4 go1",
+          "syllables": [
+            { "char": "哥", "jp": "go4", "tone": 4 },
+            { "char": "哥", "jp": "go1", "tone": 1 }
+          ],
+          "en": "Older brother",
+          "emoji": "👦",
+          "carrierZh": "哥哥同我一齊玩！",
+          "carrierJyutping": "go4 go1 tung4 ngo5 jat1 cai4 waan2!",
+          "carrierEn": "Big brother plays with me!",
+          "radical": "口",
+          "radicalMeaning": "mouth",
+          "funFact": "Look! 哥 has two 口 (mouths) stacked up — big brothers have lots to say!",
+          "isChecked": false
+        },
+        {
+          "id": "word_rat_7",
+          "zh": "家姐",
+          "jyutping": "gaa1 ze1",
+          "syllables": [
+            { "char": "家", "jp": "gaa1", "tone": 1 },
+            { "char": "姐", "jp": "ze1", "tone": 1 }
+          ],
+          "en": "Older sister",
+          "emoji": "👧",
+          "carrierZh": "家姐睇緊故事書。",
+          "carrierJyutping": "gaa1 ze1 tai2 gan2 gu3 si6 syu1.",
+          "carrierEn": "Big sister is reading a storybook.",
+          "radical": "女",
+          "radicalMeaning": "woman",
+          "funFact": "Pure Cantonese! Notice the 女 (woman) clue badge on the left of 姐.",
+          "isChecked": false
+        },
+        {
+          "id": "word_rat_8",
+          "zh": "細佬",
+          "jyutping": "sai3 lou2",
+          "syllables": [
+            { "char": "細", "jp": "sai3", "tone": 3 },
+            { "char": "佬", "jp": "lou2", "tone": 2 }
+          ],
+          "en": "Younger brother",
+          "emoji": "🧒",
+          "carrierZh": "細佬好開心呀！",
+          "carrierJyutping": "sai3 lou2 hou2 hoi1 sam1 aa3!",
+          "carrierEn": "Little brother is so happy!",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "funFact": "細 (sai3) means 'small' in Cantonese — and little sister is 細妹 (sai3 mui2)!",
+          "isChecked": false
+        }
+      ],
+      "radicalChallenges": [
+        { "radical": "女", "meaning": "Woman / Family", "prompt": "Find the character with the 女 (woman) clue badge!", "correct": "媽", "options": ["媽", "哥", "早", "多"] },
+        { "radical": "口", "meaning": "Mouth / Speaking", "prompt": "Find the polite word with the 口 (mouth) clue badge!", "correct": "唔", "options": ["唔", "家", "爸", "細"] },
+        { "radical": "日", "meaning": "Sun / Morning", "prompt": "Which character has the 日 (sun) rising at the top?", "correct": "早", "options": ["早", "姐", "多", "佬"] }
+      ],
+      "wordRecipes": [
+        { "a": { "zh": "早", "en": "early" }, "b": { "zh": "晨", "en": "morning" }, "result": { "zh": "早晨", "jyutping": "zou2 san4", "en": "Good morning!", "audioId": "word_rat_1" }, "distractors": [{ "zh": "貓", "en": "cat" }, { "zh": "水", "en": "water" }] },
+        { "a": { "zh": "多", "en": "many" }, "b": { "zh": "謝", "en": "thanks" }, "result": { "zh": "多謝", "jyutping": "do1 ze6", "en": "Thank you (gift)!", "audioId": "word_rat_3" }, "distractors": [{ "zh": "飯", "en": "rice" }, { "zh": "手", "en": "hand" }] }
+      ],
+      "sentenceForge": [
+        {
+          "en": "Good morning, Dad!",
+          "zh": "爸爸，早晨呀！",
+          "jyutping": "baa4 baa1, zou2 san4 aa3!",
+          "tiles": ["爸爸，", "早晨", "呀！"],
+          "tip": "Adding 呀 (aa3) at the end makes Cantonese greetings warm and friendly!",
+          "audioId": "word_rat_1_carrier"
+        },
+        {
+          "en": "Big brother plays with me!",
+          "zh": "哥哥同我一齊玩！",
+          "jyutping": "go4 go1 tung4 ngo5 jat1 cai4 waan2!",
+          "tiles": ["哥哥", "同我", "一齊", "玩！"],
+          "tip": "同 (tung4) means 'with' and 一齊 (jat1 cai4) means 'together' in Cantonese!",
+          "audioId": "word_rat_6_carrier"
+        }
+      ],
+      "story": {
+        "titleZh": "鼠鼠嘅早晨",
+        "titleJyutping": "syu2 syu2 ge3 zou2 san4",
+        "titleEn": "Clever Rat's Morning",
+        "pages": [
+          { "id": "story_rat_1", "emoji": "🌅🐭", "zh": "太陽出嚟啦！鼠鼠同爸爸講：「早晨呀！」", "jyutping": "taai3 joeng4 ceot1 lai4 laa3! syu2 syu2 tung4 baa4 baa1 gong2: zou2 san4 aa3!", "en": "The sun is up! Clever Rat tells Dad: 'Good morning!'" },
+          { "id": "story_rat_2", "emoji": "🍵👩", "zh": "媽媽斟咗一杯暖茶。鼠鼠話：「唔該媽媽！」", "jyutping": "maa4 maa1 zam1 zo2 jat1 bui1 nyun5 caa4. syu2 syu2 waa6: m4 goi1 maa4 maa1!", "en": "Mom poured a cup of warm tea. Rat says: 'Thank you, Mom!'" },
+          { "id": "story_rat_3", "emoji": "🎁👧", "zh": "家姐送咗一粒糖畀鼠鼠。鼠鼠好開心話：「多謝家姐！」", "jyutping": "gaa1 ze1 sung3 zo2 jat1 lap1 tong2 bei2 syu2 syu2. syu2 syu2 hou2 hoi1 sam1 waa6: do1 ze6 gaa1 ze1!", "en": "Big sister gave Rat a candy. Rat happily says: 'Thank you for the gift, Big Sister!'" },
+          { "id": "story_rat_4", "emoji": "🎈👦🧒", "zh": "哥哥同細佬都醒咗，大家一齊飲茶笑哈哈！", "jyutping": "go4 go1 tung4 sai3 lou2 dou1 sing2 zo2, daai6 gaa1 jat1 cai4 jam2 caa4 siu3 haa1 haa1!", "en": "Big brother and little brother woke up too — everyone drinks tea and laughs together!" }
+        ],
+        "riddle": {
+          "questionEn": "Why did Clever Rat say 多謝 (do1 ze6) to Big Sister, but 唔該 (m4 goi1) to Mom?",
+          "options": [
+            { "label": "Big Sister gave a gift (candy), Mom did a helpful favor (poured tea)!", "correct": true },
+            { "label": "多謝 is only for mornings!", "correct": false },
+            { "label": "唔該 means good night!", "correct": false }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ox",
+      "week": 2,
+      "zodiacZh": "牛",
+      "zodiacName": "Chef Ox",
+      "titleEn": "Dim Sum Kitchen",
+      "titleZh": "飲茶食好嘢",
+      "subtitle": "Yum cha favorites, food radicals, and delicious phrases",
+      "accent": "#E07A2B",
+      "image": "/images/guardian_ox.jpg",
+      "emoji": "🐮",
+      "greetingZh": "歡迎嚟飲茶呀！今日想食咩呢？",
+      "greetingJyutping": "fun1 jing4 lai4 jam2 caa4 aa3! gam1 jat6 soeng2 sik6 me1 ne1?",
+      "greetingEn": "Welcome to dim sum! What do you want to eat today?",
+      "dinnerMission": {
+        "zh": "好味呀！今晚食咩呀？",
+        "jyutping": "hou2 mei6 aa3! gam1 maan5 sik6 me1 aa3?",
+        "en": "Ask 'gam1 maan5 sik6 me1 aa3?' (What's for dinner?) and tell the cook 'hou2 mei6 aa3!' (Delicious!)"
+      },
+      "words": [
+        {
+          "id": "word_ox_1",
+          "zh": "飲茶",
+          "jyutping": "jam2 caa4",
+          "syllables": [
+            { "char": "飲", "jp": "jam2", "tone": 2 },
+            { "char": "茶", "jp": "caa4", "tone": 4 }
+          ],
+          "en": "Dim sum / Drink tea",
+          "emoji": "🫖",
+          "carrierZh": "我哋去飲茶啦！",
+          "carrierJyutping": "ngo5 dei6 heoi3 jam2 caa4 laa1!",
+          "carrierEn": "Let's go for dim sum!",
+          "radical": "飠",
+          "radicalMeaning": "food/drink",
+          "funFact": "In Cantonese, going out for dim sum is called 飲茶 — literally 'drink tea'!",
+          "isChecked": false
+        },
+        {
+          "id": "word_ox_2",
+          "zh": "食飯",
+          "jyutping": "sik6 faan6",
+          "syllables": [
+            { "char": "食", "jp": "sik6", "tone": 6 },
+            { "char": "飯", "jp": "faan6", "tone": 6 }
+          ],
+          "en": "Eat rice / Mealtime",
+          "emoji": "🍚",
+          "carrierZh": "快啲嚟食飯呀！",
+          "carrierJyutping": "faai3 di1 lai4 sik6 faan6 aa3!",
+          "carrierEn": "Come eat dinner quickly!",
+          "radical": "飠",
+          "radicalMeaning": "food",
+          "funFact": "食 (sik6) has a short, clipped '-k' ending — stop the sound cleanly with zero puff of air!",
+          "isChecked": true
+        },
+        {
+          "id": "word_ox_3",
+          "zh": "飲水",
+          "jyutping": "jam2 seoi2",
+          "syllables": [
+            { "char": "飲", "jp": "jam2", "tone": 2 },
+            { "char": "水", "jp": "seoi2", "tone": 2 }
+          ],
+          "en": "Drink water",
+          "emoji": "💧",
+          "carrierZh": "記得飲多啲水喎！",
+          "carrierJyutping": "gei3 dak1 jam2 do1 di1 seoi2 wo3!",
+          "carrierEn": "Remember to drink more water!",
+          "radical": "水",
+          "radicalMeaning": "water",
+          "funFact": "Notice Cantonese word order: 飲多啲水 literally says 'drink more-a-bit water'!",
+          "isChecked": false
+        },
+        {
+          "id": "word_ox_4",
+          "zh": "蝦餃",
+          "jyutping": "haa1 gaau2",
+          "syllables": [
+            { "char": "蝦", "jp": "haa1", "tone": 1 },
+            { "char": "餃", "jp": "gaau2", "tone": 2 }
+          ],
+          "en": "Shrimp dumpling (Har Gow)",
+          "emoji": "🥟",
+          "carrierZh": "我想食兩隻蝦餃。",
+          "carrierJyutping": "ngo5 soeng2 sik6 loeng5 zek3 haa1 gaau2.",
+          "carrierEn": "I want to eat two shrimp dumplings.",
+          "radical": "飠",
+          "radicalMeaning": "food",
+          "funFact": "Look at 餃 — it has the 飠 (food) clue badge on the left! Count them with 隻 (zek3)!",
+          "isChecked": false
+        },
+        {
+          "id": "word_ox_5",
+          "zh": "燒賣",
+          "jyutping": "siu1 maai2",
+          "syllables": [
+            { "char": "燒", "jp": "siu1", "tone": 1 },
+            { "char": "賣", "jp": "maai2", "tone": 2 }
+          ],
+          "en": "Siu Mai dumpling",
+          "emoji": "🟡",
+          "carrierZh": "呢籠燒賣好熱呀！",
+          "carrierJyutping": "ni1 lung4 siu1 maai2 hou2 jit6 aa3!",
+          "carrierEn": "This steamer of siu mai is super hot!",
+          "radical": "火",
+          "radicalMeaning": "fire",
+          "funFact": "See the 火 (fire) badge on the left of 燒? Also notice colloquial changed tone maai2!",
+          "isChecked": false
+        },
+        {
+          "id": "word_ox_6",
+          "zh": "叉燒包",
+          "jyutping": "caa1 siu1 baau1",
+          "syllables": [
+            { "char": "叉", "jp": "caa1", "tone": 1 },
+            { "char": "燒", "jp": "siu1", "tone": 1 },
+            { "char": "包", "jp": "baau1", "tone": 1 }
+          ],
+          "en": "BBQ pork bun",
+          "emoji": "🥯",
+          "carrierZh": "牛牛最鍾意叉燒包！",
+          "carrierJyutping": "ngau4 ngau2 zeoi3 zung1 ji3 caa1 siu1 baau1!",
+          "carrierEn": "Chef Ox loves BBQ pork buns best!",
+          "radical": "火",
+          "radicalMeaning": "fire",
+          "funFact": "All three syllables are Tone 1 High Level! Watch Spy Letter 'c' = 'ts' in caa1!",
+          "isChecked": false
+        },
+        {
+          "id": "word_ox_7",
+          "zh": "橙",
+          "jyutping": "caang2",
+          "syllables": [
+            { "char": "橙", "jp": "caang2", "tone": 2 }
+          ],
+          "en": "Orange",
+          "emoji": "🍊",
+          "carrierZh": "呢個橙好甜喎！",
+          "carrierJyutping": "ni1 go3 caang2 hou2 tim4 wo3!",
+          "carrierEn": "Whoa, this orange is so sweet!",
+          "radical": "木",
+          "radicalMeaning": "tree/wood",
+          "funFact": "Oranges grow on trees, so 橙 has the 木 (wood) badge! Pronounced with rising Tone 2 caang2!",
+          "isChecked": false
+        },
+        {
+          "id": "word_ox_8",
+          "zh": "雪糕",
+          "jyutping": "syut3 gou1",
+          "syllables": [
+            { "char": "雪", "jp": "syut3", "tone": 3 },
+            { "char": "糕", "jp": "gou1", "tone": 1 }
+          ],
+          "en": "Ice cream",
+          "emoji": "🍦",
+          "carrierZh": "食完飯有雪糕食呀！",
+          "carrierJyutping": "sik6 jyun4 faan6 jau5 syut3 gou1 sik6 aa3!",
+          "carrierEn": "After dinner there is ice cream!",
+          "radical": "雨",
+          "radicalMeaning": "weather/rain",
+          "funFact": "Amazing word recipe: 雪 (snow) + 糕 (cake) = 雪糕 (ice cream)! Plus clipped '-t' in syut3!",
+          "isChecked": true
+        }
+      ],
+      "radicalChallenges": [
+        { "radical": "飠", "meaning": "Food / Eating", "prompt": "Find the dim sum character carrying the 飠 (food) badge!", "correct": "餃", "options": ["餃", "橙", "雪", "水"] },
+        { "radical": "火", "meaning": "Fire / Cooking", "prompt": "Which character has the 火 (fire) badge on the left?", "correct": "燒", "options": ["燒", "飯", "包", "茶"] },
+        { "radical": "木", "meaning": "Tree / Wood", "prompt": "Which fruit grows on trees and carries the 木 badge?", "correct": "橙", "options": ["橙", "蝦", "飲", "賣"] }
+      ],
+      "wordRecipes": [
+        { "a": { "zh": "雪", "en": "snow" }, "b": { "zh": "糕", "en": "cake" }, "result": { "zh": "雪糕", "jyutping": "syut3 gou1", "en": "Ice cream!", "audioId": "word_ox_8" }, "distractors": [{ "zh": "茶", "en": "tea" }, { "zh": "狗", "en": "dog" }] },
+        { "a": { "zh": "飲", "en": "drink" }, "b": { "zh": "茶", "en": "tea" }, "result": { "zh": "飲茶", "jyutping": "jam2 caa4", "en": "Dim sum!", "audioId": "word_ox_1" }, "distractors": [{ "zh": "橙", "en": "orange" }, { "zh": "鞋", "en": "shoe" }] }
+      ],
+      "sentenceForge": [
+        {
+          "en": "Let's go for dim sum!",
+          "zh": "我哋去飲茶啦！",
+          "jyutping": "ngo5 dei6 heoi3 jam2 caa4 laa1!",
+          "tiles": ["我哋", "去", "飲茶", "啦！"],
+          "tip": "啦 (laa1) at the end makes a friendly suggestion — 'Let's go!'",
+          "audioId": "word_ox_1_carrier"
+        },
+        {
+          "en": "I want to eat two shrimp dumplings.",
+          "zh": "我想食兩隻蝦餃。",
+          "jyutping": "ngo5 soeng2 sik6 loeng5 zek3 haa1 gaau2.",
+          "tiles": ["我想", "食", "兩隻", "蝦餃。"],
+          "tip": "In Cantonese, say 食 (sik6) for eat and 兩隻 (loeng5 zek3) for two dumplings!",
+          "audioId": "word_ox_4_carrier"
+        }
+      ],
+      "story": {
+        "titleZh": "牛牛大廚嘅點心",
+        "titleJyutping": "ngau4 ngau2 daai6 cyu4 ge3 dim2 sam1",
+        "titleEn": "Chef Ox's Dim Sum",
+        "pages": [
+          { "id": "story_ox_1", "emoji": "🐮🫖", "zh": "星期日，大家去牛牛茶樓飲茶呀！", "jyutping": "sing1 kei4 jat6, daai6 gaa1 heoi3 ngau4 ngau2 caa4 lau4 jam2 caa4 aa3!", "en": "On Sunday, everyone visits Chef Ox's tea house for dim sum!" },
+          { "id": "story_ox_2", "emoji": "🥟🟡", "zh": "牛牛推住點心車嗌：「新鮮蝦餃同燒賣出爐啦！」", "jyutping": "ngau4 ngau2 teoi1 zyu6 dim2 sam1 ce1 aai3: san1 sin1 haa1 gaau2 tung4 siu1 maai2 ceot1 lou4 laa3!", "en": "Chef Ox pushes the cart shouting: 'Fresh har gow and siu mai are out!'" },
+          { "id": "story_ox_3", "emoji": "🥯🍊", "zh": "兔仔食咗一個叉燒包，再食一個甜橙，笑住話：「好味喎！」", "jyutping": "tou3 zai2 sik6 zo2 jat1 go3 caa1 siu1 baau1, zoi3 sik6 jat1 go3 tim4 caang2, siu3 zyu6 waa6: hou2 mei6 wo3!", "en": "Rabbit eats a BBQ pork bun and a sweet orange, smiling: 'Whoa, delicious!'" },
+          { "id": "story_ox_4", "emoji": "🍦🎉", "zh": "食完飯仲有雪糕食！大家一齊話：「唔該牛牛大廚！」", "jyutping": "sik6 jyun4 faan6 zung6 jau5 syut3 gou1 sik6! daai6 gaa1 jat1 cai4 waa6: m4 goi1 ngau4 ngau2 daai6 cyu4!", "en": "After the meal there's even ice cream! Everyone cheers: 'Thank you, Chef Ox!'" }
+        ],
+        "riddle": {
+          "questionEn": "What special treat came AFTER eating the meal?",
+          "options": [
+            { "label": "雪糕 (syut3 gou1) — Ice cream!", "correct": true },
+            { "label": "飲水 (jam2 seoi2) — Water", "correct": false },
+            { "label": "燒賣 (siu1 maai2) — Siu Mai", "correct": false }
+          ]
+        }
+      }
+    },
+    {
+      "id": "tiger",
+      "week": 3,
+      "zodiacZh": "虎",
+      "zodiacName": "Playful Tiger",
+      "titleEn": "Animal Meadow & Classifiers",
+      "titleZh": "動物同量詞",
+      "subtitle": "Animals, Cantonese classifiers (隻 vs. 條), and animal radicals",
+      "accent": "#2E8B6E",
+      "image": "/images/guardian_tiger.jpg",
+      "emoji": "🐯",
+      "greetingZh": "哈囉！嚟睇下我啲動物朋友啦！",
+      "greetingJyutping": "haa1 lo3! lai4 tai2 haa5 ngo5 di1 dung6 mat6 pang4 jau5 laa1!",
+      "greetingEn": "Hello! Come see my animal friends!",
+      "dinnerMission": {
+        "zh": "隻狗好得意呀！",
+        "jyutping": "zek3 gau2 hou2 dak1 ji3 aa3!",
+        "en": "Spot a pet, stuffed animal, or bird today and say 'zek3 [animal] hou2 dak1 ji3 aa3!' (The ___ is so cute!)"
+      },
+      "words": [
+        {
+          "id": "word_tiger_1",
+          "zh": "貓",
+          "jyutping": "maau1",
+          "syllables": [{ "char": "貓", "jp": "maau1", "tone": 1 }],
+          "en": "Cat",
+          "emoji": "🐱",
+          "carrierZh": "隻貓好得意呀！",
+          "carrierJyutping": "zek3 maau1 hou2 dak1 ji3 aa3!",
+          "carrierEn": "The cat is so cute!",
+          "radical": "犭",
+          "radicalMeaning": "animal",
+          "funFact": "Cats go 'meow' and Cantonese says maau1! Plus 隻貓 alone means 'the cat'!",
+          "isChecked": false
+        },
+        {
+          "id": "word_tiger_2",
+          "zh": "狗",
+          "jyutping": "gau2",
+          "syllables": [{ "char": "狗", "jp": "gau2", "tone": 2 }],
+          "en": "Dog",
+          "emoji": "🐶",
+          "carrierZh": "呢隻狗跑得好快！",
+          "carrierJyutping": "ni1 zek3 gau2 paau2 dak1 hou2 faai3!",
+          "carrierEn": "This dog runs really fast!",
+          "radical": "犭",
+          "radicalMeaning": "animal",
+          "funFact": "Look on the left of 狗 — it wears the exact same 犭 (animal) badge as 貓 and 豬!",
+          "isChecked": false
+        },
+        {
+          "id": "word_tiger_3",
+          "zh": "魚",
+          "jyutping": "jyu2",
+          "syllables": [{ "char": "魚", "jp": "jyu2", "tone": 2 }],
+          "en": "Fish",
+          "emoji": "🐟",
+          "carrierZh": "條魚喺水入面游！",
+          "carrierJyutping": "tiu4 jyu2 hai2 seoi2 jap6 min6 jau4!",
+          "carrierEn": "The fish is swimming in the water!",
+          "radical": "魚",
+          "radicalMeaning": "fish pictograph",
+          "funFact": "Fish are long and wiggly, so they use classifier 條 (tiu4) instead of 隻 (zek3)!",
+          "isChecked": false
+        },
+        {
+          "id": "word_tiger_4",
+          "zh": "雀仔",
+          "jyutping": "zoek3 zai2",
+          "syllables": [
+            { "char": "雀", "jp": "zoek3", "tone": 3 },
+            { "char": "仔", "jp": "zai2", "tone": 2 }
+          ],
+          "en": "Little bird",
+          "emoji": "🐦",
+          "carrierZh": "隻雀仔飛得好高！",
+          "carrierJyutping": "zek3 zoek3 zai2 fei1 dak1 hou2 gou1!",
+          "carrierEn": "The little bird flies so high!",
+          "radical": "隹",
+          "radicalMeaning": "bird",
+          "funFact": "Adding 仔 (zai2) makes words cute and little in Cantonese! Notice clipped '-k' in zoek3.",
+          "isChecked": true
+        },
+        {
+          "id": "word_tiger_5",
+          "zh": "豬",
+          "jyutping": "zyu1",
+          "syllables": [{ "char": "豬", "jp": "zyu1", "tone": 1 }],
+          "en": "Pig",
+          "emoji": "🐷",
+          "carrierZh": "隻豬好鍾意食嘢！",
+          "carrierJyutping": "zek3 zyu1 hou2 zung1 ji3 sik6 je5!",
+          "carrierEn": "The pig loves to eat!",
+          "radical": "犭",
+          "radicalMeaning": "animal",
+          "funFact": "Zodiac Animal #12! Tone 1 high flat zyu1 with the 犭 animal badge.",
+          "isChecked": false
+        },
+        {
+          "id": "word_tiger_6",
+          "zh": "牛",
+          "jyutping": "ngau4",
+          "syllables": [{ "char": "牛", "jp": "ngau4", "tone": 4 }],
+          "en": "Ox / Cow",
+          "emoji": "🐮",
+          "carrierZh": "隻牛好大力呀！",
+          "carrierJyutping": "zek3 ngau4 hou2 daai6 lik6 aa3!",
+          "carrierEn": "The ox is so strong!",
+          "radical": "牛",
+          "radicalMeaning": "ox horns",
+          "funFact": "See the little horn sticking up on the left of 牛? Starts with Cantonese 'ng-'!",
+          "isChecked": false
+        },
+        {
+          "id": "word_tiger_7",
+          "zh": "馬",
+          "jyutping": "maa5",
+          "syllables": [{ "char": "馬", "jp": "maa5", "tone": 5 }],
+          "en": "Horse",
+          "emoji": "🐴",
+          "carrierZh": "隻馬跑得好快喎！",
+          "carrierJyutping": "zek3 maa5 paau2 dak1 hou2 faai3 wo3!",
+          "carrierEn": "Whoa, the horse runs so fast!",
+          "radical": "馬",
+          "radicalMeaning": "horse pictograph",
+          "funFact": "The four dots at the bottom of Traditional 馬 are the horse's four galloping hooves!",
+          "isChecked": false
+        },
+        {
+          "id": "word_tiger_8",
+          "zh": "鴨",
+          "jyutping": "aap3",
+          "syllables": [{ "char": "鴨", "jp": "aap3", "tone": 3 }],
+          "en": "Duck",
+          "emoji": "🦆",
+          "carrierZh": "隻鴨仔游水好叻！",
+          "carrierJyutping": "zek3 aap3 zai2 jau4 seoi2 hou2 lek1!",
+          "carrierEn": "The duckling is great at swimming!",
+          "radical": "鳥",
+          "radicalMeaning": "bird",
+          "funFact": "Close your lips sharply for '-p' in aap3 — a crisp mid checked tone!",
+          "isChecked": true
+        }
+      ],
+      "radicalChallenges": [
+        { "radical": "犭", "meaning": "Animal Friend", "prompt": "Find the animal character with the 犭 badge on the left!", "correct": "貓", "options": ["貓", "魚", "鴨", "牛"] },
+        { "radical": "鳥", "meaning": "Feathered Bird", "prompt": "Which animal has the 鳥 (bird) clue on the right?", "correct": "鴨", "options": ["鴨", "狗", "豬", "馬"] },
+        { "radical": "犭", "meaning": "Animal Friend", "prompt": "Spot another furry friend wearing the 犭 badge!", "correct": "狗", "options": ["狗", "魚", "牛", "馬"] }
+      ],
+      "wordRecipes": [
+        { "a": { "zh": "雀", "en": "bird" }, "b": { "zh": "仔", "en": "little" }, "result": { "zh": "雀仔", "jyutping": "zoek3 zai2", "en": "Little bird!", "audioId": "word_tiger_4" }, "distractors": [{ "zh": "飯", "en": "rice" }, { "zh": "茶", "en": "tea" }] },
+        { "a": { "zh": "一條", "en": "one (long)" }, "b": { "zh": "龍龍", "en": "dragon" }, "result": { "zh": "一條龍龍", "jyutping": "jat1 tiu4 lung4 lung2", "en": "One dragon!", "audioId": "zodiac_dragon" }, "distractors": [{ "zh": "飯", "en": "rice" }, { "zh": "茶", "en": "tea" }] }
+      ],
+      "sentenceForge": [
+        {
+          "en": "The cat is so cute!",
+          "zh": "隻貓好得意呀！",
+          "jyutping": "zek3 maau1 hou2 dak1 ji3 aa3!",
+          "tiles": ["隻貓", "好得意", "呀！"],
+          "tip": "Cantonese superpower: 隻貓 (Classifier + Noun) means 'the cat' without needing 'this/that'!",
+          "audioId": "word_tiger_1_carrier"
+        },
+        {
+          "en": "The fish swims in the water!",
+          "zh": "條魚喺水入面游！",
+          "jyutping": "tiu4 jyu2 hai2 seoi2 jap6 min6 jau4!",
+          "tiles": ["條魚", "喺水入面", "游！"],
+          "tip": "Long wiggly animals like fish (魚), dragons (龍), and snakes (蛇) use 條 (tiu4)!",
+          "audioId": "word_tiger_3_carrier"
+        }
+      ],
+      "story": {
+        "titleZh": "虎虎捉迷藏",
+        "titleJyutping": "fu2 fu2 zuk1 mai4 cong4",
+        "titleEn": "Tiger's Hide-and-Seek",
+        "pages": [
+          { "id": "story_tiger_1", "emoji": "🐯🌿", "zh": "虎虎喺竹林玩捉迷藏：「我嚟搵你哋啦！」", "jyutping": "fu2 fu2 hai2 zuk1 lam4 waan2 zuk1 mai4 cong4: ngo5 lai4 wan2 nei5 dei6 laa3!", "en": "Tiger plays hide-and-seek in the bamboo grove: 'I'm coming to find you!'" },
+          { "id": "story_tiger_2", "emoji": "🐱🐶", "zh": "草叢後面有隻貓同隻狗！虎虎笑話：「搵到你哋啦！」", "jyutping": "cou2 cung4 hau6 min6 jau5 zek3 maau1 tung4 zek3 gau2! fu2 fu2 siu3 waa6: wan2 dou2 nei5 dei6 laa3!", "en": "Behind the bush are a cat and a dog! Tiger laughs: 'Found you!'" },
+          { "id": "story_tiger_3", "emoji": "🐟🦆", "zh": "小河入面有條魚同隻鴨仔喺度游水喎！", "jyutping": "siu2 ho4 jap6 min6 jau5 tiu4 jyu2 tung4 zek3 aap3 zai2 hai2 dou6 jau4 seoi2 wo3!", "en": "In the little stream, a fish and a duckling are swimming!" },
+          { "id": "story_tiger_4", "emoji": "🐦🎉", "zh": "樹上面隻雀仔唱歌，全部動物朋友一齊拍手！", "jyutping": "syu6 soeng6 min6 zek3 zoek3 zai2 coeng3 go1, cyun4 bou6 dung6 mat6 pang4 jau5 jat1 cai4 paak3 sau2!", "en": "The little bird sings in the tree, and all the animal friends clap together!" }
+        ],
+        "riddle": {
+          "questionEn": "Which animal in Tiger's story used the long-wiggly classifier 條 (tiu4)?",
+          "options": [
+            { "label": "魚 (jyu2) — Fish (條魚)!", "correct": true },
+            { "label": "貓 (maau1) — Cat", "correct": false },
+            { "label": "鴨仔 (aap3 zai2) — Duckling", "correct": false }
+          ]
+        }
+      }
+    },
+    {
+      "id": "rabbit",
+      "week": 4,
+      "zodiacZh": "兔",
+      "zodiacName": "Jade Rabbit",
+      "titleEn": "Lantern Market: Numbers & Colors",
+      "titleZh": "數字同顏色",
+      "subtitle": "Counting 1–10, lantern colors, and crisp checked tones (-p, -t, -k)",
+      "accent": "#C97B18",
+      "image": "/images/guardian_rabbit.jpg",
+      "emoji": "🐰",
+      "greetingZh": "睇下呢度啲燈籠幾靚！一齊數下啦！",
+      "greetingJyutping": "tai2 haa5 ni1 dou6 di1 dang1 lung4 gei2 leng3! jat1 cai4 sou2 haa5 laa1!",
+      "greetingEn": "Look how pretty the lanterns are! Let's count them together!",
+      "dinnerMission": {
+        "zh": "一、二、三、六、八、十！",
+        "jyutping": "jat1, ji6, saam1, luk6, baat3, sap6!",
+        "en": "Count 1 to 10 in Cantonese while setting the table, or ask 'nei5 jau5 mou5 hung4 sik1 aa3?' (Do you have red?)"
+      },
+      "words": [
+        {
+          "id": "word_rabbit_1",
+          "zh": "一",
+          "jyutping": "jat1",
+          "syllables": [{ "char": "一", "jp": "jat1", "tone": 1 }],
+          "en": "One (1)",
+          "emoji": "1️⃣",
+          "carrierZh": "我有一個紅燈籠。",
+          "carrierJyutping": "ngo5 jau5 jat1 go3 hung4 dang1 lung4.",
+          "carrierEn": "I have one red lantern.",
+          "radical": "一",
+          "radicalMeaning": "one stroke",
+          "funFact": "Spy Letter 'j' sounds like 'y', and '-t' stops crisp and high: jat1!",
+          "isChecked": true
+        },
+        {
+          "id": "word_rabbit_2",
+          "zh": "二",
+          "jyutping": "ji6",
+          "syllables": [{ "char": "二", "jp": "ji6", "tone": 6 }],
+          "en": "Two (2)",
+          "emoji": "2️⃣",
+          "carrierZh": "一、二、三，開始！",
+          "carrierJyutping": "jat1, ji6, saam1, hoi1 ci2!",
+          "carrierEn": "One, two, three, start!",
+          "radical": "二",
+          "radicalMeaning": "two strokes",
+          "funFact": "Use 二 (ji6) when counting, and 兩 (loeng5) before classifiers like 兩個燈籠!",
+          "isChecked": false
+        },
+        {
+          "id": "word_rabbit_3",
+          "zh": "三",
+          "jyutping": "saam1",
+          "syllables": [{ "char": "三", "jp": "saam1", "tone": 1 }],
+          "en": "Three (3)",
+          "emoji": "3️⃣",
+          "carrierZh": "三隻兔仔跳呀跳！",
+          "carrierJyutping": "saam1 zek3 tou3 zai2 tiu3 aa3 tiu3!",
+          "carrierEn": "Three bunnies hop and hop!",
+          "radical": "一",
+          "radicalMeaning": "three lines",
+          "funFact": "Close your lips gently to hum '-m' at the end of saam1 — a special Cantonese ending!",
+          "isChecked": false
+        },
+        {
+          "id": "word_rabbit_4",
+          "zh": "六",
+          "jyutping": "luk6",
+          "syllables": [{ "char": "六", "jp": "luk6", "tone": 6 }],
+          "en": "Six (6)",
+          "emoji": "6️⃣",
+          "carrierZh": "六盞燈籠好光呀！",
+          "carrierJyutping": "luk6 zaan2 dang1 lung4 hou2 gwong1 aa3!",
+          "carrierEn": "Six lanterns are so bright!",
+          "radical": "八",
+          "radicalMeaning": "number",
+          "funFact": "Low checked tone '-k': luk6 stops quick and low!",
+          "isChecked": true
+        },
+        {
+          "id": "word_rabbit_5",
+          "zh": "八",
+          "jyutping": "baat3",
+          "syllables": [{ "char": "八", "jp": "baat3", "tone": 3 }],
+          "en": "Eight (8)",
+          "emoji": "8️⃣",
+          "carrierZh": "八係好意頭嘅數字！",
+          "carrierJyutping": "baat3 hai6 hou2 ji3 tau4 ge3 sou3 zi6!",
+          "carrierEn": "Eight is a super lucky number!",
+          "radical": "八",
+          "radicalMeaning": "split in two",
+          "funFact": "In Cantonese, 八 (baat3) rhymes with 發 (faat3, good fortune) — the luckiest number!",
+          "isChecked": true
+        },
+        {
+          "id": "word_rabbit_6",
+          "zh": "十",
+          "jyutping": "sap6",
+          "syllables": [{ "char": "十", "jp": "sap6", "tone": 6 }],
+          "en": "Ten (10)",
+          "emoji": "🔟",
+          "carrierZh": "我數到十啦！",
+          "carrierJyutping": "ngo5 sou2 dou3 sap6 laa3!",
+          "carrierEn": "I counted to ten!",
+          "radical": "十",
+          "radicalMeaning": "ten",
+          "funFact": "Low checked tone '-p': close your lips cleanly on sap6!",
+          "isChecked": true
+        },
+        {
+          "id": "word_rabbit_7",
+          "zh": "紅色",
+          "jyutping": "hung4 sik1",
+          "syllables": [
+            { "char": "紅", "jp": "hung4", "tone": 4 },
+            { "char": "色", "jp": "sik1", "tone": 1 }
+          ],
+          "en": "Red",
+          "emoji": "🔴",
+          "carrierZh": "我鍾意紅色嘅燈籠！",
+          "carrierJyutping": "ngo5 zung1 ji3 hung4 sik1 ge3 dang1 lung4!",
+          "carrierEn": "I like the red lantern!",
+          "radical": "糹",
+          "radicalMeaning": "silk thread",
+          "funFact": "紅 has 糹 (silk) on the left — ancient red silk! 色 (sik1) means 'color'.",
+          "isChecked": true
+        },
+        {
+          "id": "word_rabbit_8",
+          "zh": "藍色",
+          "jyutping": "laam4 sik1",
+          "syllables": [
+            { "char": "藍", "jp": "laam4", "tone": 4 },
+            { "char": "色", "jp": "sik1", "tone": 1 }
+          ],
+          "en": "Blue",
+          "emoji": "🔵",
+          "carrierZh": "個天係藍色㗎！",
+          "carrierJyutping": "go3 tin1 hai6 laam4 sik1 gaa3!",
+          "carrierEn": "The sky is blue!",
+          "radical": "艹",
+          "radicalMeaning": "plant/grass",
+          "funFact": "艹 (plant) sits on top of 藍 because blue indigo dye comes from plants!",
+          "isChecked": true
+        }
+      ],
+      "radicalChallenges": [
+        { "radical": "艹", "meaning": "Plants / Leaves", "prompt": "Which color comes from indigo plants and wears the 艹 badge on top?", "correct": "藍", "options": ["藍", "紅", "八", "十"] },
+        { "radical": "糹", "meaning": "Silk Thread", "prompt": "Find the color wearing the 糹 (silk) badge on the left!", "correct": "紅", "options": ["紅", "藍", "六", "三"] },
+        { "radical": "一", "meaning": "Simple Strokes", "prompt": "Which number is literally three neat lines stacked up?", "correct": "三", "options": ["三", "六", "八", "十"] }
+      ],
+      "wordRecipes": [
+        { "a": { "zh": "紅", "en": "red" }, "b": { "zh": "色", "en": "color" }, "result": { "zh": "紅色", "jyutping": "hung4 sik1", "en": "Red color!", "audioId": "word_rabbit_7" }, "distractors": [{ "zh": "魚", "en": "fish" }, { "zh": "飯", "en": "rice" }] },
+        { "a": { "zh": "藍", "en": "blue" }, "b": { "zh": "色", "en": "color" }, "result": { "zh": "藍色", "jyutping": "laam4 sik1", "en": "Blue color!", "audioId": "word_rabbit_8" }, "distractors": [{ "zh": "早", "en": "early" }, { "zh": "馬", "en": "horse" }] }
+      ],
+      "sentenceForge": [
+        {
+          "en": "I like the red lantern!",
+          "zh": "我鍾意紅色嘅燈籠！",
+          "jyutping": "ngo5 zung1 ji3 hung4 sik1 ge3 dang1 lung4!",
+          "tiles": ["我鍾意", "紅色嘅", "燈籠！"],
+          "tip": "鍾意 (zung1 ji3) is the everyday Cantonese word for 'like'!",
+          "audioId": "word_rabbit_7_carrier"
+        },
+        {
+          "en": "The sky is blue!",
+          "zh": "個天係藍色㗎！",
+          "jyutping": "go3 tin1 hai6 laam4 sik1 gaa3!",
+          "tiles": ["個天", "係", "藍色", "㗎！"],
+          "tip": "係 (hai6) means 'is' and 㗎 (gaa3) adds warm Cantonese emphasis!",
+          "audioId": "word_rabbit_8_carrier"
+        }
+      ],
+      "story": {
+        "titleZh": "兔兔數燈籠",
+        "titleJyutping": "tou3 tou3 sou2 dang1 lung4",
+        "titleEn": "Jade Rabbit Counts Lanterns",
+        "pages": [
+          { "id": "story_rabbit_1", "emoji": "🐰🏮", "zh": "今晚係燈籠節！兔仔幫大家掛燈籠。", "jyutping": "gam1 maan5 hai6 dang1 lung4 zit3! tou3 zai2 bong1 daai6 gaa1 gwaa3 dang1 lung4.", "en": "Tonight is the Lantern Festival! Rabbit helps hang lanterns." },
+          { "id": "story_rabbit_2", "emoji": "🔴🏮", "zh": "兔仔數下：「一、二、三！三個紅色燈籠好靚呀！」", "jyutping": "tou3 zai2 sou2 haa5: jat1, ji6, saam1! saam1 go3 hung4 sik1 dang1 lung4 hou2 leng3 aa3!", "en": "Rabbit counts: '1, 2, 3! Three red lanterns are so pretty!'" },
+          { "id": "story_rabbit_3", "emoji": "🔵✨", "zh": "仲有藍色燈籠呀！數到六、八、十，成條街都發光！", "jyutping": "zung6 jau5 laam4 sik1 dang1 lung4 aa3! sou2 dou3 luk6, baat3, sap6, seng4 tiu4 gaai1 dou1 faat3 gwong1!", "en": "There are blue lanterns too! Counting to 6, 8, 10, the whole street glows!" },
+          { "id": "story_rabbit_4", "emoji": "🌕🎉", "zh": "大家問兔仔：「你有冇黃色燈籠呀？」兔仔笑住舉起月亮！", "jyutping": "daai6 gaa1 man6 tou3 zai2: nei5 jau5 mou5 wong4 sik1 dang1 lung4 aa3? tou3 zai2 siu3 zyu6 geoi2 hei2 jyut6 loeng6!", "en": "Everyone asks Rabbit: 'Do you have a yellow lantern?' Rabbit smiles and points at the moon!" }
+        ],
+        "riddle": {
+          "questionEn": "Which number in Rabbit's market is famous for rhyming with good luck (發 faat3)?",
+          "options": [
+            { "label": "八 (baat3) — Eight!", "correct": true },
+            { "label": "二 (ji6) — Two", "correct": false },
+            { "label": "三 (saam1) — Three", "correct": false }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dragon",
+      "week": 5,
+      "zodiacZh": "龍",
+      "zodiacName": "Sky Dragon",
+      "titleEn": "Action Peak & Body Moves",
+      "titleZh": "動作同身體",
+      "subtitle": "Action verbs, body parts, progressive 緊 (-ing), and TPR play",
+      "accent": "#2E7D63",
+      "image": "/images/guardian_dragon.jpg",
+      "emoji": "🐲",
+      "greetingZh": "準備好未呀？跟住龍龍一齊郁下啦！",
+      "greetingJyutping": "zeon2 bei6 hou2 mei6 aa3? gan1 zyu6 lung4 lung4 jat1 cai4 juk1 haa5 laa1!",
+      "greetingEn": "Are you ready? Move along with Sky Dragon!",
+      "dinnerMission": {
+        "zh": "跳！跑！拍手！",
+        "jyutping": "tiu3! paau2! paak3 sau2!",
+        "en": "Play 1-minute Cantonese Simon Says tonight: shout 'tiu3!' (jump), 'paak3 sau2!' (clap), 'tai2!' (look), 'fan3 gaau3!' (sleep)!"
+      },
+      "words": [
+        {
+          "id": "word_dragon_1",
+          "zh": "睇",
+          "jyutping": "tai2",
+          "syllables": [{ "char": "睇", "jp": "tai2", "tone": 2 }],
+          "en": "Look / Watch / Read",
+          "emoji": "👀",
+          "carrierZh": "快啲睇下天上面！",
+          "carrierJyutping": "faai3 di1 tai2 haa5 tin1 soeng6 min6!",
+          "carrierEn": "Quick, look up at the sky!",
+          "radical": "目",
+          "radicalMeaning": "eye",
+          "funFact": "Pure Cantonese! Use 睇 for looking, watching TV (睇電視), and reading books (睇書)!",
+          "isChecked": false
+        },
+        {
+          "id": "word_dragon_2",
+          "zh": "聽",
+          "jyutping": "teng1",
+          "syllables": [{ "char": "聽", "jp": "teng1", "tone": 1 }],
+          "en": "Listen / Hear",
+          "emoji": "👂",
+          "carrierZh": "留心聽下咩聲？",
+          "carrierJyutping": "lau4 sam1 teng1 haa5 me1 seng1?",
+          "carrierEn": "Listen closely — what sound is that?",
+          "radical": "耳",
+          "radicalMeaning": "ear + heart",
+          "funFact": "Traditional 聽 has BOTH 耳 (ear) and 心 (heart) — real listening uses your heart!",
+          "isChecked": false
+        },
+        {
+          "id": "word_dragon_3",
+          "zh": "講",
+          "jyutping": "gong2",
+          "syllables": [{ "char": "講", "jp": "gong2", "tone": 2 }],
+          "en": "Speak / Say",
+          "emoji": "🗣️",
+          "carrierZh": "我識講廣東話呀！",
+          "carrierJyutping": "ngo5 sik1 gong2 gwong2 dung1 waa2 aa3!",
+          "carrierEn": "I can speak Cantonese!",
+          "radical": "言",
+          "radicalMeaning": "speech/words",
+          "funFact": "言 (words) sits on the left of 講! Say 我識講廣東話呀 with pride!",
+          "isChecked": false
+        },
+        {
+          "id": "word_dragon_4",
+          "zh": "跑",
+          "jyutping": "paau2",
+          "syllables": [{ "char": "跑", "jp": "paau2", "tone": 2 }],
+          "en": "Run",
+          "emoji": "🏃",
+          "carrierZh": "隻狗跑緊呀！",
+          "carrierJyutping": "zek3 gau2 paau2 gan2 aa3!",
+          "carrierEn": "The dog is running!",
+          "radical": "足",
+          "radicalMeaning": "foot",
+          "funFact": "Add 緊 (gan2) right after a verb for '-ing': 跑緊 = running!",
+          "isChecked": false
+        },
+        {
+          "id": "word_dragon_5",
+          "zh": "跳",
+          "jyutping": "tiu3",
+          "syllables": [{ "char": "跳", "jp": "tiu3", "tone": 3 }],
+          "en": "Jump",
+          "emoji": "🦘",
+          "carrierZh": "兔仔跳得好高呀！",
+          "carrierJyutping": "tou3 zai2 tiu3 dak1 hou2 gou1 aa3!",
+          "carrierEn": "The bunny jumps so high!",
+          "radical": "足",
+          "radicalMeaning": "foot",
+          "funFact": "Both 跑 (run) and 跳 (jump) wear the 足 (foot) clue badge on the left!",
+          "isChecked": false
+        },
+        {
+          "id": "word_dragon_6",
+          "zh": "拍手",
+          "jyutping": "paak3 sau2",
+          "syllables": [
+            { "char": "拍", "jp": "paak3", "tone": 3 },
+            { "char": "手", "jp": "sau2", "tone": 2 }
+          ],
+          "en": "Clap hands",
+          "emoji": "👏",
+          "carrierZh": "大家一齊拍手啦！",
+          "carrierJyutping": "daai6 gaa1 jat1 cai4 paak3 sau2 laa1!",
+          "carrierEn": "Everyone clap hands together!",
+          "radical": "扌",
+          "radicalMeaning": "hand",
+          "funFact": "拍 (paak3) wears the 扌 (hand) badge AND sounds just like a crisp hand clap!",
+          "isChecked": true
+        },
+        {
+          "id": "word_dragon_7",
+          "zh": "眼",
+          "jyutping": "ngaan5",
+          "syllables": [{ "char": "眼", "jp": "ngaan5", "tone": 5 }],
+          "en": "Eye",
+          "emoji": "👁️",
+          "carrierZh": "擘大隻眼睇下！",
+          "carrierJyutping": "maak3 daai6 zek3 ngaan5 tai2 haa5!",
+          "carrierEn": "Open your eyes wide and look!",
+          "radical": "目",
+          "radicalMeaning": "eye",
+          "funFact": "Just like 睇 (look), 眼 wears the 目 (eye) badge on the left!",
+          "isChecked": false
+        },
+        {
+          "id": "word_dragon_8",
+          "zh": "瞓覺",
+          "jyutping": "fan3 gaau3",
+          "syllables": [
+            { "char": "瞓", "jp": "fan3", "tone": 3 },
+            { "char": "覺", "jp": "gaau3", "tone": 3 }
+          ],
+          "en": "Sleep",
+          "emoji": "😴",
+          "carrierZh": "隻貓瞓緊覺呀。",
+          "carrierJyutping": "zek3 maau1 fan3 gan2 gaau3 aa3.",
+          "carrierEn": "The cat is sleeping.",
+          "radical": "目",
+          "radicalMeaning": "eye",
+          "funFact": "Pure Cantonese character 瞓! Notice 目 (eye) on the left — resting your eyes!",
+          "isChecked": false
+        }
+      ],
+      "radicalChallenges": [
+        { "radical": "足", "meaning": "Foot / Leg Action", "prompt": "Find an action word with the 足 (foot) clue badge!", "correct": "跳", "options": ["跳", "睇", "拍", "講"] },
+        { "radical": "目", "meaning": "Eye / Seeing", "prompt": "Which Cantonese verb wears the 目 (eye) badge?", "correct": "睇", "options": ["睇", "跑", "聽", "手"] },
+        { "radical": "扌", "meaning": "Hand Action", "prompt": "Spot the hand-action character wearing 扌!", "correct": "拍", "options": ["拍", "眼", "跳", "講"] }
+      ],
+      "wordRecipes": [
+        { "a": { "zh": "拍", "en": "clap/pat" }, "b": { "zh": "手", "en": "hand" }, "result": { "zh": "拍手", "jyutping": "paak3 sau2", "en": "Clap hands!", "audioId": "word_dragon_6" }, "distractors": [{ "zh": "魚", "en": "fish" }, { "zh": "茶", "en": "tea" }] },
+        { "a": { "zh": "瞓", "en": "lie down" }, "b": { "zh": "覺", "en": "nap/sleep" }, "result": { "zh": "瞓覺", "jyutping": "fan3 gaau3", "en": "Sleep!", "audioId": "word_dragon_8" }, "distractors": [{ "zh": "橙", "en": "orange" }, { "zh": "鞋", "en": "shoe" }] }
+      ],
+      "sentenceForge": [
+        {
+          "en": "I can speak Cantonese!",
+          "zh": "我識講廣東話呀！",
+          "jyutping": "ngo5 sik1 gong2 gwong2 dung1 waa2 aa3!",
+          "tiles": ["我識", "講", "廣東話", "呀！"],
+          "tip": "識 (sik1) means 'know how to' — the coolest sentence to tell relatives!",
+          "audioId": "word_dragon_3_carrier"
+        },
+        {
+          "en": "Everyone clap hands together!",
+          "zh": "大家一齊拍手啦！",
+          "jyutping": "daai6 gaa1 jat1 cai4 paak3 sau2 laa1!",
+          "tiles": ["大家", "一齊", "拍手", "啦！"],
+          "tip": "大家 (daai6 gaa1) means 'everyone'!",
+          "audioId": "word_dragon_6_carrier"
+        }
+      ],
+      "story": {
+        "titleZh": "龍龍練功夫",
+        "titleJyutping": "lung4 lung2 lin6 gung1 fu1",
+        "titleEn": "Sky Dragon's Kung Fu",
+        "pages": [
+          { "id": "story_dragon_1", "emoji": "🐲☁️", "zh": "朝早，條龍仔喺雲上面練功夫！", "jyutping": "ziu1 zou2, tiu4 lung4 zai2 hai2 wan4 soeng6 min6 lin6 gung1 fu1!", "en": "In the morning, little Sky Dragon practices kung fu on the clouds!" },
+          { "id": "story_dragon_2", "emoji": "🏃🦘", "zh": "龍仔跑呀跑，仲跳得好高呀！", "jyutping": "lung4 zai2 paau2 aa3 paau2, zung6 tiu3 dak1 hou2 gou1 aa3!", "en": "Dragon runs and runs, and jumps super high!" },
+          { "id": "story_dragon_3", "emoji": "👀👏", "zh": "虎虎同兔仔睇見，一齊拍手話：「龍仔好勁呀！」", "jyutping": "fu2 fu2 tung4 tou3 zai2 tai2 gin3, jat1 cai4 paak3 sau2 waa6: lung4 zai2 hou2 ging6 aa3!", "en": "Tiger and Rabbit watch and clap together: 'Dragon is awesome!'" },
+          { "id": "story_dragon_4", "emoji": "😴☁️", "zh": "玩到攰啦！條龍仔閉埋隻眼，喺軟綿綿嘅雲上面瞓覺。", "jyutping": "waan2 dou3 gui6 laa3! tiu4 lung4 zai2 bai3 maai4 zek3 ngaan5, hai2 jyun5 min4 min4 ge3 wan4 soeng6 min6 fan3 gaau3.", "en": "Tired from playing! Little Dragon closes his eyes and naps on a fluffy cloud." }
+        ],
+        "riddle": {
+          "questionEn": "Which two radicals inside 聽 (teng1, listen) remind us how to listen well?",
+          "options": [
+            { "label": "耳 (ear) and 心 (heart)!", "correct": true },
+            { "label": "火 (fire) and 水 (water)", "correct": false },
+            { "label": "木 (wood) and 魚 (fish)", "correct": false }
+          ]
+        }
+      }
+    },
+    {
+      "id": "snake",
+      "week": 6,
+      "zodiacZh": "蛇",
+      "zodiacName": "Cozy Snake",
+      "titleEn": "Cozy Home & Feelings",
+      "titleZh": "屋企同心情",
+      "subtitle": "Around the house, feelings, Cantonese word order & mood particles",
+      "accent": "#3A6EA5",
+      "image": "/images/guardian_snake.jpg",
+      "emoji": "🐍",
+      "greetingZh": "入嚟坐啦！我屋企好舒服㗎！",
+      "greetingJyutping": "jap6 lai4 co5 laa1! ngo5 uk1 kei2 hou2 syu1 fuk6 gaa3!",
+      "greetingEn": "Come in and sit! My home is super cozy!",
+      "dinnerMission": {
+        "zh": "你食先啦！",
+        "jyutping": "nei5 sik6 sin1 laa1!",
+        "en": "Before dinner starts, politely tell someone 'nei5 sik6 sin1 laa1!' (You eat first!) — classic Cantonese respect!"
+      },
+      "words": [
+        {
+          "id": "word_snake_1",
+          "zh": "屋企",
+          "jyutping": "uk1 kei2",
+          "syllables": [
+            { "char": "屋", "jp": "uk1", "tone": 1 },
+            { "char": "企", "jp": "kei2", "tone": 2 }
+          ],
+          "en": "Home",
+          "emoji": "🏠",
+          "carrierZh": "我返屋企啦！",
+          "carrierJyutping": "ngo5 faan1 uk1 kei2 laa3!",
+          "carrierEn": "I'm heading home!",
+          "radical": "尸",
+          "radicalMeaning": "roof/shelter",
+          "funFact": "100% authentic Cantonese! Plus 屋 (uk1) is a high checked tone ending in '-k'!",
+          "isChecked": true
+        },
+        {
+          "id": "word_snake_2",
+          "zh": "檯",
+          "jyutping": "toi2",
+          "syllables": [{ "char": "檯", "jp": "toi2", "tone": 2 }],
+          "en": "Table",
+          "emoji": "🪵",
+          "carrierZh": "本書喺張檯上面。",
+          "carrierJyutping": "bun2 syu1 hai2 zoeng1 toi2 soeng6 min6.",
+          "carrierEn": "The book is on the table.",
+          "radical": "木",
+          "radicalMeaning": "wood",
+          "funFact": "Tables are made of wood (木)! Uses flat-surface classifier 張 (zoeng1).",
+          "isChecked": false
+        },
+        {
+          "id": "word_snake_3",
+          "zh": "椅",
+          "jyutping": "ji2",
+          "syllables": [{ "char": "椅", "jp": "ji2", "tone": 2 }],
+          "en": "Chair",
+          "emoji": "🪑",
+          "carrierZh": "請坐喺張椅度啦。",
+          "carrierJyutping": "cing2 co5 hai2 zoeng1 ji2 dou6 laa1.",
+          "carrierEn": "Please sit on the chair.",
+          "radical": "木",
+          "radicalMeaning": "wood",
+          "funFact": "Both 檯 (table) and 椅 (chair) share the 木 (wood) badge — and Spy Letter 'j' = 'y' in ji2!",
+          "isChecked": false
+        },
+        {
+          "id": "word_snake_4",
+          "zh": "開心",
+          "jyutping": "hoi1 sam1",
+          "syllables": [
+            { "char": "開", "jp": "hoi1", "tone": 1 },
+            { "char": "心", "jp": "sam1", "tone": 1 }
+          ],
+          "en": "Happy",
+          "emoji": "😄",
+          "carrierZh": "我今日好開心呀！",
+          "carrierJyutping": "ngo5 gam1 jat6 hou2 hoi1 sam1 aa3!",
+          "carrierEn": "I am so happy today!",
+          "radical": "心",
+          "radicalMeaning": "heart",
+          "funFact": "Beautiful word recipe: 開 (open) + 心 (heart) = 開心 (happy)!",
+          "isChecked": false
+        },
+        {
+          "id": "word_snake_5",
+          "zh": "唔開心",
+          "jyutping": "m4 hoi1 sam1",
+          "syllables": [
+            { "char": "唔", "jp": "m4", "tone": 4 },
+            { "char": "開", "jp": "hoi1", "tone": 1 },
+            { "char": "心", "jp": "sam1", "tone": 1 }
+          ],
+          "en": "Sad / Unhappy",
+          "emoji": "😢",
+          "carrierZh": "唔好唔開心啦！",
+          "carrierJyutping": "m4 hou2 m4 hoi1 sam1 laa1!",
+          "carrierEn": "Don't be sad!",
+          "radical": "心",
+          "radicalMeaning": "heart",
+          "funFact": "Put 唔 (m4, not) before 開心 to flip it into its opposite!",
+          "isChecked": false
+        },
+        {
+          "id": "word_snake_6",
+          "zh": "喺邊度",
+          "jyutping": "hai2 bin1 dou6",
+          "syllables": [
+            { "char": "喺", "jp": "hai2", "tone": 2 },
+            { "char": "邊", "jp": "bin1", "tone": 1 },
+            { "char": "度", "jp": "dou6", "tone": 6 }
+          ],
+          "en": "Where?",
+          "emoji": "🔍",
+          "carrierZh": "隻貓喺邊度呀？",
+          "carrierJyutping": "zek3 maau1 hai2 bin1 dou6 aa3?",
+          "carrierEn": "Where is the cat?",
+          "radical": "口",
+          "radicalMeaning": "mouth",
+          "funFact": "Pure spoken Cantonese! Ask '[Thing] 喺邊度呀？' whenever something goes missing!",
+          "isChecked": false
+        },
+        {
+          "id": "word_snake_7",
+          "zh": "畀我",
+          "jyutping": "bei2 ngo5",
+          "syllables": [
+            { "char": "畀", "jp": "bei2", "tone": 2 },
+            { "char": "我", "jp": "ngo5", "tone": 5 }
+          ],
+          "en": "Give me",
+          "emoji": "🤲",
+          "carrierZh": "唔該畀本書我呀！",
+          "carrierJyutping": "m4 goi1 bei2 bun2 syu1 ngo5 aa3!",
+          "carrierEn": "Please give me the book!",
+          "radical": "田",
+          "radicalMeaning": "give",
+          "funFact": "Cantonese grammar gem: put the item BEFORE 'me' — 畀本書我 ('give book me')!",
+          "isChecked": false
+        },
+        {
+          "id": "word_snake_8",
+          "zh": "你食先",
+          "jyutping": "nei5 sik6 sin1",
+          "syllables": [
+            { "char": "你", "jp": "nei5", "tone": 5 },
+            { "char": "食", "jp": "sik6", "tone": 6 },
+            { "char": "先", "jp": "sin1", "tone": 1 }
+          ],
+          "en": "You eat first!",
+          "emoji": "🥢",
+          "carrierZh": "爸爸，你食先啦！",
+          "carrierJyutping": "baa4 baa1, nei5 sik6 sin1 laa1!",
+          "carrierEn": "Dad, you eat first!",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "funFact": "Classic Cantonese syntax: 先 (sin1, 'first') goes at the END of the action!",
+          "isChecked": true
+        }
+      ],
+      "radicalChallenges": [
+        { "radical": "木", "meaning": "Wood / Furniture", "prompt": "Find the furniture character wearing the 木 (wood) badge!", "correct": "椅", "options": ["椅", "屋", "心", "喺"] },
+        { "radical": "心", "meaning": "Heart / Feelings", "prompt": "Which character literally means 'heart' inside 開心 (happy)?", "correct": "心", "options": ["心", "檯", "度", "畀"] },
+        { "radical": "口", "meaning": "Mouth / Spoken Cantonese", "prompt": "Find the spoken Cantonese word for 'at' wearing 口!", "correct": "喺", "options": ["喺", "椅", "先", "開"] }
+      ],
+      "wordRecipes": [
+        { "a": { "zh": "開", "en": "open" }, "b": { "zh": "心", "en": "heart" }, "result": { "zh": "開心", "jyutping": "hoi1 sam1", "en": "Happy!", "audioId": "word_snake_4" }, "distractors": [{ "zh": "貓", "en": "cat" }, { "zh": "藍", "en": "blue" }] },
+        { "a": { "zh": "唔", "en": "not" }, "b": { "zh": "開心", "en": "happy" }, "result": { "zh": "唔開心", "jyutping": "m4 hoi1 sam1", "en": "Sad / Unhappy!", "audioId": "word_snake_5" }, "distractors": [{ "zh": "茶", "en": "tea" }, { "zh": "魚", "en": "fish" }] }
+      ],
+      "sentenceForge": [
+        {
+          "en": "Please give me the book!",
+          "zh": "唔該畀本書我呀！",
+          "jyutping": "m4 goi1 bei2 bun2 syu1 ngo5 aa3!",
+          "tiles": ["唔該", "畀", "本書", "我呀！"],
+          "tip": "Authentic Cantonese order: 畀 (give) + 本書 (the book) + 我 (me)!",
+          "audioId": "word_snake_7_carrier"
+        },
+        {
+          "en": "Dad, you eat first!",
+          "zh": "爸爸，你食先啦！",
+          "jyutping": "baa4 baa1, nei5 sik6 sin1 laa1!",
+          "tiles": ["爸爸，", "你", "食先", "啦！"],
+          "tip": "In Cantonese, 先 (sin1, 'first') always comes right AFTER the verb!",
+          "audioId": "word_snake_8_carrier"
+        }
+      ],
+      "story": {
+        "titleZh": "蛇蛇搵書",
+        "titleJyutping": "se4 se4 wan2 syu1",
+        "titleEn": "Cozy Snake's Lost Book",
+        "pages": [
+          { "id": "story_snake_1", "emoji": "🐍😢", "zh": "蛇蛇喺屋企搵緊故事書，佢好唔開心：「我本書喺邊度呀？」", "jyutping": "se4 se4 hai2 uk1 kei2 wan2 gan2 gu3 si6 syu1, keoi5 hou2 m4 hoi1 sam1: ngo5 bun2 syu1 hai2 bin1 dou6 aa3?", "en": "Snake searches home for a storybook, feeling sad: 'Where is my book?'" },
+          { "id": "story_snake_2", "emoji": "🪵🪑", "zh": "鼠鼠幫佢睇張檯上面，又睇張椅下面。", "jyutping": "syu2 syu2 bong1 keoi5 tai2 zoeng1 toi2 soeng6 min6, jau6 tai2 zoeng1 ji2 haa6 min6.", "en": "Clever Rat checks on top of the table and under the chair." },
+          { "id": "story_snake_3", "emoji": "🐱📖", "zh": "嘩！原來隻貓瞓緊喺本書上面喎！", "jyutping": "waa3! jyun4 loi4 zek3 maau1 fan3 gan2 hai2 bun2 syu1 soeng6 min6 wo3!", "en": "Whoa! Turns out the cat was sleeping right on top of the book!" },
+          { "id": "story_snake_4", "emoji": "🐍😄", "zh": "鼠鼠話：「畀本書你啦！」蛇蛇笑得好開心：「唔該晒！一齊睇書啦！」", "jyutping": "syu2 syu2 waa6: bei2 bun2 syu1 nei5 laa1! se4 se4 siu3 dak1 hou2 hoi1 sam1: m4 goi1 saai3! jat1 cai4 tai2 syu1 laa1!", "en": "Rat says: 'Here's the book!' Snake beams happily: 'Thank you! Let's read together!'" }
+        ],
+        "riddle": {
+          "questionEn": "Where was Cozy Snake's missing book hiding?",
+          "options": [
+            { "label": "Under the sleeping cat (隻貓瞓緊喺上面)!", "correct": true },
+            { "label": "Inside Chef Ox's dim sum steamer", "correct": false },
+            { "label": "Up on Sky Dragon's cloud", "correct": false }
+          ]
+        }
+      }
+    }
+  ]
+}
