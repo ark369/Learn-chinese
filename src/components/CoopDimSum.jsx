@@ -3,6 +3,7 @@ import { ArrowLeft, Volume2, Sparkles, RotateCcw } from 'lucide-react';
 import curriculum from '../data/curriculum.json';
 import { playCantoneseAudio, playRandomCheer, playSfx } from '../utils/audio';
 import { assetUrl } from '../utils/assets';
+import WordVisual from './WordVisual';
 
 const OX_WORDS = curriculum.realms.find((r) => r.id === 'ox').words;
 const WORD_MAP = Object.fromEntries(OX_WORDS.map((w) => [w.id, w]));
@@ -217,7 +218,7 @@ export default function CoopDimSum({ onBack, onCompleteCoop }) {
               alignItems: 'center',
               justifyContent: 'center',
               gap: 12,
-              minHeight: 58,
+              minHeight: 62,
               flexWrap: 'wrap',
             }}
           >
@@ -228,9 +229,13 @@ export default function CoopDimSum({ onBack, onCompleteCoop }) {
               </span>
             ) : (
               tray.map((id) => (
-                <span key={id} style={{ fontSize: '1.5rem' }} title={WORD_MAP[id].en}>
-                  {WORD_MAP[id].emoji}{' '}
-                  <span className="zh" lang="zh-HK" style={{ fontSize: '1.05rem' }}>
+                <span
+                  key={id}
+                  style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}
+                  title={WORD_MAP[id].en}
+                >
+                  <WordVisual word={WORD_MAP[id]} size="xs" />
+                  <span className="zh" lang="zh-HK" style={{ fontSize: '1.08rem' }}>
                     {WORD_MAP[id].zh}
                   </span>
                 </span>
@@ -238,7 +243,7 @@ export default function CoopDimSum({ onBack, onCompleteCoop }) {
             )}
           </div>
 
-          <div className="choices-grid" style={{ margin: 0, maxWidth: 'none' }}>
+          <div className="choices-grid coop-cart-grid" style={{ margin: 0, maxWidth: 'none' }}>
             {OX_WORDS.map((w) => {
               const picked = tray.includes(w.id);
               return (
@@ -246,12 +251,10 @@ export default function CoopDimSum({ onBack, onCompleteCoop }) {
                   key={w.id}
                   type="button"
                   className={`choice-btn ${picked ? 'correct' : ''}`}
-                  style={{ minHeight: 96, padding: 12 }}
+                  style={{ minHeight: 118, padding: 12 }}
                   onClick={() => handleTapDish(w)}
                 >
-                  <span className="choice-emoji" style={{ fontSize: '2.2rem' }}>
-                    {w.emoji}
-                  </span>
+                  <WordVisual word={w} size="md" />
                   <span className="zh" lang="zh-HK" style={{ fontSize: '1.15rem' }}>
                     {w.zh}
                   </span>

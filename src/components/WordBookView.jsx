@@ -3,6 +3,7 @@ import { ArrowLeft, Volume2, Turtle } from 'lucide-react';
 import curriculum from '../data/curriculum.json';
 import { playCantoneseAudio } from '../utils/audio';
 import { getDisplayName } from '../utils/storage';
+import WordVisual from './WordVisual';
 
 const ALL_WORDS = curriculum.realms.flatMap((realm) =>
   realm.words.map((word) => ({ ...word, realmId: realm.id, realmEmoji: realm.emoji, realmName: realm.zodiacName }))
@@ -82,7 +83,7 @@ export default function WordBookView({ profile, onBack }) {
                 </span>
               </div>
 
-              <div style={{ fontSize: '2.2rem', lineHeight: 1.1 }}>{w.emoji}</div>
+              <WordVisual word={w} size="sm" />
               <div className="zh" lang="zh-HK" style={{ fontSize: '1.6rem' }}>
                 {w.zh}
               </div>

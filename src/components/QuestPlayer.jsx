@@ -14,6 +14,7 @@ import { EchoParrot, PitchRiderWidget } from './PitchRiderGame';
 import { playCantoneseAudio, playRandomCheer, playSfx } from '../utils/audio';
 import { getDisplayName } from '../utils/storage';
 import { assetUrl } from '../utils/assets';
+import WordVisual from './WordVisual';
 
 const TONE_MAP = Object.fromEntries(curriculum.tones.map((t) => [t.tone, t]));
 
@@ -388,7 +389,9 @@ export default function QuestPlayer({
               )}
             </div>
 
-            <div className="vocab-emoji-hero">{word.emoji}</div>
+            <div className="vocab-emoji-hero">
+              <WordVisual word={word} size="xl" />
+            </div>
 
             <CantoText
               syllables={word.syllables}
@@ -775,7 +778,7 @@ export default function QuestPlayer({
                   className={`choice-btn ${earStatus?.done && opt.id === word.id ? 'correct' : ''}`}
                   onClick={() => handleListenPick(opt)}
                 >
-                  <span className="choice-emoji">{opt.emoji}</span>
+                  <WordVisual word={opt} size="md" />
                   <span className="zh" lang="zh-HK" style={{ fontSize: '1.5rem' }}>
                     {opt.zh}
                   </span>
@@ -876,9 +879,7 @@ export default function QuestPlayer({
                     className={`choice-btn ${masteryStatus?.done && opt.id === word.id ? 'correct' : ''}`}
                     onClick={() => handleGift(opt)}
                   >
-                    <span className="choice-emoji" style={{ fontSize: '3.2rem' }}>
-                      {opt.emoji}
-                    </span>
+                    <WordVisual word={opt} size="lg" />
                     <span className="zh" lang="zh-HK" style={{ fontSize: '1.65rem' }}>
                       {opt.zh}
                     </span>
@@ -1110,7 +1111,9 @@ export default function QuestPlayer({
                 Type letters with or without tone numbers (bonus star if you include tone digits!)
               </p>
 
-              <div className="vocab-emoji-hero" style={{ fontSize: '3.2rem' }}>{w.emoji}</div>
+              <div className="vocab-emoji-hero">
+                <WordVisual word={w} size="lg" />
+              </div>
               <div className="zh" lang="zh-HK" style={{ fontSize: '2.8rem', marginBottom: 4 }}>
                 {w.zh}
               </div>
@@ -1287,7 +1290,19 @@ export default function QuestPlayer({
                 </span>
               </div>
 
-              <div className="story-scene">{page.emoji}</div>
+              <div className="story-scene">
+                {Array.isArray(page.images) && page.images.length > 0 ? (
+                  <div className="story-scene-gallery">
+                    {page.images.map((imgPath, i) => (
+                      <div key={i} className="story-scene-art">
+                        <img src={assetUrl(imgPath)} alt={`${story.titleEn} scene ${i + 1}`} />
+                      </div>
+                    ))}
+                  </div>
+                ) : (
+                  page.emoji
+                )}
+              </div>
 
               <p className="story-zh-line" lang="zh-HK">
                 {page.zh}

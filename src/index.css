@@ -1324,6 +1324,109 @@ button {
   color: #fffdf8;
 }
 
+/* WordVisual — Watercolor Food Cards & Emoji Fallback */
+.word-visual-frame {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 18px;
+  overflow: hidden;
+  background: var(--paper-bg);
+  border: 2px solid var(--paper-warm);
+  box-shadow: 0 4px 12px rgba(68, 46, 26, 0.09);
+  flex-shrink: 0;
+}
+
+.word-visual-frame.size-xs {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  border-width: 1.5px;
+}
+
+.word-visual-frame.size-sm {
+  width: 66px;
+  height: 66px;
+  border-radius: 14px;
+}
+
+.word-visual-frame.size-md {
+  width: 82px;
+  height: 82px;
+  border-radius: 16px;
+}
+
+.word-visual-frame.size-lg {
+  width: 106px;
+  height: 106px;
+  border-radius: 20px;
+}
+
+.word-visual-frame.size-xl {
+  width: 132px;
+  height: 132px;
+  border-radius: 22px;
+  border-width: 3px;
+  margin-bottom: 4px;
+}
+
+.word-visual-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.word-visual-emoji {
+  display: inline-block;
+  line-height: 1.05;
+}
+
+.word-visual-emoji.size-xs {
+  font-size: 1.45rem;
+}
+
+.word-visual-emoji.size-sm {
+  font-size: 2.2rem;
+}
+
+.word-visual-emoji.size-md {
+  font-size: 2.7rem;
+}
+
+.word-visual-emoji.size-lg {
+  font-size: 3.3rem;
+}
+
+.word-visual-emoji.size-xl {
+  font-size: 4.4rem;
+}
+
+.story-scene-gallery {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.story-scene-art {
+  width: 132px;
+  height: 132px;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 3px solid var(--card-surface);
+  box-shadow: 0 6px 16px rgba(68, 46, 26, 0.12);
+  background: var(--paper-bg);
+}
+
+.story-scene-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
 /* Responsive Breakpoints (iPad & Mobile Ready) */
 @media (max-width: 900px) {
   .top-nav {
@@ -1361,8 +1464,10 @@ button {
   }
   .upcoming-grid,
   .zodiac-board-grid,
-  .wordbook-grid {
+  .wordbook-grid,
+  .choices-grid.coop-cart-grid {
     grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
   }
   .hero-banner-img {
     height: 210px;
